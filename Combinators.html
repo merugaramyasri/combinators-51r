@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Combinators </title>
+</head>
+<body>
+<style>
+   .weird > p {
+      color: lawngreen;
+      background-color: antiquewhite;    
+   }
+   .weird > span {
+    color: blueviolet;
+    background-color:sandybrown;
+   }
+    article ~ p{
+        color:green;
+        background-color: greenyellow;
+    }
+     p+span{
+        color: bisque;
+        background-color: cadetblue;
+     }
+     .outer>p{
+        color: yellow;
+        background-color: violet;
+     }
+     div>p{
+        color: deeppink;
+        background-color: deepskyblue;
+     }
+     article>p{
+        color: darkorange;
+        background-color: mediumslateblue;
+     }
+</style>
+  <section class="outer">
+    <div class="middle">
+      <article class="weird">
+        <p>Paragraph 1</p>
+        <span>Span in article</span>
+      </article>
+      <p>Paragraph 2</p>
+      <span>Span in middle</span>
+      <div>
+        <p>Nested Paragraph 3</p>
+      </div>
+    </div>
+    <p>Paragraph 4</p>
+    <span>Span in outer</span>
+  </section>
+
+  <article>
+    <p>Paragraph 5</p>
+  </article>
+
+  <p>Paragraph 6</p>
+
+</body>
+</html>
